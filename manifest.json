@@ -1,0 +1,9 @@
+{
+  "id": "qmd-search-ui",
+  "name": "QMD Search UI",
+  "version": "0.1.0",
+  "minAppVersion": "1.6.0",
+  "description": "Search your vault with the local qmd CLI from a clean native Obsidian interface.",
+  "author": "Saksham Bhutani",
+  "isDesktopOnly": true
+}

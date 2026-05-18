@@ -1,0 +1,25 @@
+{
+  "name": "qmd-search-ui",
+  "version": "0.1.0",
+  "description": "Search your Obsidian vault with the local qmd CLI.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "install-local": "npm run build && mkdir -p ../../vault/.obsidian/plugins/qmd-search-ui && cp main.js manifest.json styles.css ../../vault/.obsidian/plugins/qmd-search-ui/"
+  },
+  "keywords": [
+    "obsidian",
+    "qmd",
+    "search"
+  ],
+  "author": "Saksham Bhutani",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.24.2",
+    "obsidian": "^1.7.2",
+    "typescript": "^5.7.2"
+  }
+}
